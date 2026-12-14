@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--vangnlkdaire-glbc.com.tr/sitemap.xml
